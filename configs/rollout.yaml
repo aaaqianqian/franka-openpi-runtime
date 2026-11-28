@@ -1,0 +1,4 @@
+execution_horizon: 5
+max_episode_steps: 800
+output_dir: outputs
+require_operator_confirmation: true

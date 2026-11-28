@@ -1,0 +1,11 @@
+robot_ip: 192.0.2.10
+hardware_quaternion_order: xyzw
+relative_velocity: 0.05
+relative_acceleration: 0.05
+motion_enabled: true
+gripper:
+  open_width_m: 0.08
+  grasp_width_m: 0.00
+  speed_m_s: 0.03
+  force_n: 15.0
+  epsilon_outer: 1.0

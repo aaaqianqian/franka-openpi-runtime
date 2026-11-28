@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "franka-openpi-runtime"
+version = "0.1.0"
+description = "Guarded Franka runtime for OpenPI joint and fixed-EE-anchor policies"
+requires-python = ">=3.10,<3.11"
+dependencies = ["numpy", "scipy", "PyYAML", "openpi-client==0.1.2"]
+
+[project.scripts]
+franka-openpi = "franka_openpi_runtime.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+

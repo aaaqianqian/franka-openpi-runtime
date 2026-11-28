@@ -1,0 +1,21 @@
+# Candidate amplitudes, not validated robot trajectories or LIBERO-Plus values.
+# Check physical left/right: the examples below define left as base +Y.
+# Set confirmed: true per variant only after choosing its direction/amplitude.
+reference_frame: robot_base
+eef_frame: panda_link8
+variants:
+  nominal:
+    translation_m: [0.0, 0.0, 0.0]
+    yaw_deg: 0.0
+  left_rotated:
+    confirmed: true
+    translation_m: [0.0, 0.10, 0.0]
+    yaw_deg: 45.0
+  right_rotated:
+    confirmed: true
+    translation_m: [0.0, -0.10, 0.0]
+    yaw_deg: -45.0
+  forward_elevated:
+    confirmed: true
+    translation_m: [0.04, 0.0, 0.02]
+    yaw_deg: 30.0

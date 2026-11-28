@@ -1,0 +1,15 @@
+confirmed: true
+joint:
+  lower_rad: [-2.80, -1.70, -2.80, -3.00, -2.80, 0.00, -2.80]
+  upper_rad: [2.80, 1.70, 2.80, -0.10, 2.80, 3.70, 2.80]
+  max_delta_rad: 0.10
+cartesian:
+  workspace_min_m: [0.20, -0.55, 0.005]
+  workspace_max_m: [0.75, 0.55, 0.75]
+  max_translation_m: 0.08
+  max_rotation_rad: 0.20
+  quaternion_norm_tolerance: 0.001
+time:
+  max_snapshot_age_s: 0.60
+  max_command_age_s: 0.60
+  max_anchor_age_s: 0.60
